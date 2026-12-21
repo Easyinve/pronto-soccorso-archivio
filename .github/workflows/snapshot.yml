@@ -1,0 +1,25 @@
+name: Fotografia pronto soccorso
+
+on:
+  schedule:
+    # ogni 30 minuti (GitHub può ritardare l'avvio di qualche minuto)
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archivio
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica la situazione attuale
+        run: python3 scripts/snapshot.py
+      - name: Salva nel repository
+        run: bash scripts/commit.sh "Fotografia $(date -u +%Y-%m-%dT%H:%MZ)"

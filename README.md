@@ -1,0 +1,85 @@
+# Archivio pronto soccorso
+
+Archivio storico delle persone presenti nei pronto soccorso italiani, costruito per un'inchiesta sulla pressione sui PS.
+I dati vengono raccolti dall'API JSON pubblica di [prontosoccorsi.it](https://prontosoccorsi.it/), un osservatorio indipendente che a sua volta legge le fonti regionali e aziendali ufficiali.
+
+**Copertura**: 18 aree, circa 342 presidi. Lo storico orario parte dal 1° ottobre 2026.
+
+| Area | Presidi | Area | Presidi |
+|---|---|---|---|
+| Lombardia | 123 | Bologna | 16 |
+| Veneto | 53 | Friuli Venezia Giulia | 15 |
+| Lazio | 50 | Liguria | 13 |
+| Palermo e Trapani | 19 | Trento | 11 |
+| Toscana centro | 9 | Cosenza | 8 |
+| Bolzano | 7 | Romagna | 7 |
+| Ferrara | 4 | FBF Napoli e Benevento | 2 |
+| Vercelli | 2 | Caserta, Dulbecco (CZ), Valle d'Aosta | 1 ciascuno |
+
+**Mancano** Puglia, gran parte della Campania, Sicilia (oltre Palermo e Trapani), Toscana (oltre l'area centro), Piemonte (oltre Vercelli), Calabria (oltre Cosenza e Dulbecco), Umbria, Sardegna, Molise e Basilicata.
+I motivi sono spiegati in [Metodo, fonti e limiti](https://prontosoccorsi.it/info): in diversi casi il dato in tempo reale non è pubblicato.
+
+## Cosa viene raccolto
+
+| Cartella | Contenuto | Frequenza | Fonte API |
+|---|---|---|---|
+| `data/snapshot/AAAA/MM/AAAA-MM-GG.csv` | Fotografia completa di ogni presidio: in attesa **e in visita** per codice, più campi extra dove la fonte li dà (osservazione, presenti, in attesa di ricovero, media 24h) | ogni 30 min | `/regioni/{area}/presidi` |
+| `data/aree/AAAA/MM/AAAA-MM-GG.csv` | Indicatori aggregati per area | ogni 30 min | `/regioni/{area}/presidi` (kpi) |
+| `data/grezzo/AAAA/MM/AAAA-MM-GG.csv` | Serie a ~10 minuti: in attesa per codice e totale in visita | ogni 12 ore (ultime 24h) | `/presidi/{slug}/storico?intervallo=24h` |
+| `data/orario/AAAA-MM.csv` | Medie orarie (colonna `n` = rilevazioni nell'ora) | recupero una tantum, 90 giorni | `/presidi/{slug}/storico?intervallo=90g` |
+| `data/anagrafica/presidi.csv` | Nome, comune, provincia, azienda, coordinate, classificazione (DEA) | ogni 30 min | `/regioni/{area}/presidi` |
+
+L'API conserva il dato grezzo solo per **48 ore**, poi tiene soltanto le medie orarie per 90 giorni. Per questo la serie grezza va scaricata almeno una volta al giorno.
+
+Tutti gli orari `t`, `rilevato_il` e `scaricato_il` sono in UTC. La colonna `ora_locale` è l'ora italiana. I file giornalieri sono divisi per data UTC.
+Le righe sono deduplicate su (`id`, `rilevato_il`) o (`id`, `t`): se una fonte resta ferma non si creano duplicati, e il presidio è marcato `stale=1`.
+
+### Colonne principali
+
+- `attesa_<codice>`: persone in attesa con quel codice (rosso, arancione, giallo, verde, bianco)
+- `in_visita_<codice>`: persone già in carico (solo negli snapshot)
+- `attesa_totale`, `attesa_bassa` (= verde + bianco), `in_visita_totale`
+- `stale`: 1 se la fonte non aggiorna più quel presidio; `ha_dati`: 0 se la fonte non pubblica numeri
+- una cella vuota significa "non pubblicato dalla fonte", non zero
+
+## Automazione
+
+Due GitHub Action salvano i dati direttamente nel repository:
+
+- `snapshot.yml`: ogni 30 minuti
+- `storico.yml`: ogni 12 ore, modalità `grezzo`. Si può lanciare a mano da *Actions → Serie storica → Run workflow*, anche in modalità `orario` per riscaricare i 90 giorni.
+
+Su un repository **privato** il piano gratuito di GitHub include 2.000 minuti di Actions al mese. Questa configurazione ne usa circa 1.700: non aumentare la frequenza senza controllare i consumi (*Settings → Billing*).
+Su un repository pubblico i minuti sono illimitati.
+
+## Uso in locale
+
+Gli script di raccolta usano solo la libreria standard (Python ≥ 3.9):
+
+```bash
+python3 scripts/snapshot.py          # fotografia attuale
+python3 scripts/storico.py grezzo    # ultime 24 ore a 10 minuti
+python3 scripts/storico.py orario    # ultimi 90 giorni, medie orarie
+```
+
+Su macOS, con Python installato da python.org, può comparire `CERTIFICATE_VERIFY_FAILED`. In quel caso aggiungi `export SSL_CERT_FILE=/etc/ssl/cert.pem`.
+
+Analisi (richiede `pip install pandas`):
+
+```bash
+python3 analisi/analisi.py --da 2026-10-01
+```
+
+Lo script produce in `analisi/output/`: carico giornaliero per area, profilo per giorno della settimana e ora, classifica dei presidi, composizione per codice e completezza della serie per presidio.
+
+## Avvertenze metodologiche
+
+1. **Non sono tempi di attesa.** I numeri contano le persone presenti, in attesa o in visita, in un dato momento.
+2. **Le fonti non sono omogenee.** Ogni regione o azienda pubblica con definizioni, frequenze e campi diversi (per esempio "osservazione" esiste solo per Lazio, Palermo-Trapani, Toscana centro e Trento). I confronti tra aree vanno fatti con cautela. Meglio confrontare ogni presidio con se stesso nel tempo.
+3. **Dati di seconda mano.** prontosoccorsi.it normalizza le fonti originali. Per i passaggi decisivi dell'inchiesta conviene verificare sulla fonte primaria: l'elenco è in `https://prontosoccorsi.it/llms.txt`.
+4. **Buchi.** Una fonte può andare giù, e le Action possono saltare o ritardare. `analisi/output/copertura.csv` mostra la completezza per presidio.
+
+## Licenze e permessi
+
+- Solo Trento (APSS) pubblica con licenza dichiarata (CC BY 4.0). Le altre fonti non dichiarano una licenza di riuso: i dati vanno citati con attribuzione alla fonte originale e a prontosoccorsi.it.
+- L'API è pubblicizzata in `llms.txt` e documentata su `/api/docs`, ma `robots.txt` contiene `Disallow: /api/`. Gli script fanno poche chiamate, distanziate e con uno User-Agent riconoscibile. È comunque consigliabile **contattare il curatore del sito** (vedi [Chi siamo](https://prontosoccorsi.it/chi-siamo)), anche perché ha l'archivio completo dal 1° ottobre 2026.

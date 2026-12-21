@@ -1,0 +1,31 @@
+name: Serie storica pronto soccorso
+
+on:
+  schedule:
+    # ogni 12 ore: l'API conserva il dato grezzo per 48 ore, così c'è ampio margine
+    - cron: "20 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "grezzo (ultime 24h a 10 minuti) oppure orario (90 giorni, medie orarie)"
+        default: grezzo
+        type: choice
+        options: [grezzo, orario]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archivio
+  cancel-in-progress: false
+
+jobs:
+  storico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica la serie storica
+        run: python3 scripts/storico.py "${{ inputs.modo || 'grezzo' }}"
+      - name: Salva nel repository
+        run: bash scripts/commit.sh "Storico ${{ inputs.modo || 'grezzo' }} $(date -u +%Y-%m-%dT%H:%MZ)"
