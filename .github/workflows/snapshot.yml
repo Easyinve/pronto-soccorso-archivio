@@ -2,8 +2,8 @@ name: Fotografia pronto soccorso
 
 on:
   schedule:
-    # ogni 30 minuti (GitHub può ritardare l'avvio di qualche minuto)
-    - cron: "7,37 * * * *"
+    # ogni 15 minuti (GitHub può ritardare l'avvio di qualche minuto)
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:

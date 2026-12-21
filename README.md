@@ -23,11 +23,11 @@ I motivi sono spiegati in [Metodo, fonti e limiti](https://prontosoccorsi.it/inf
 
 | Cartella | Contenuto | Frequenza | Fonte API |
 |---|---|---|---|
-| `data/snapshot/AAAA/MM/AAAA-MM-GG.csv` | Fotografia completa di ogni presidio: in attesa **e in visita** per codice, più campi extra dove la fonte li dà (osservazione, presenti, in attesa di ricovero, media 24h) | ogni 30 min | `/regioni/{area}/presidi` |
-| `data/aree/AAAA/MM/AAAA-MM-GG.csv` | Indicatori aggregati per area | ogni 30 min | `/regioni/{area}/presidi` (kpi) |
+| `data/snapshot/AAAA/MM/AAAA-MM-GG.csv` | Fotografia completa di ogni presidio: in attesa **e in visita** per codice, più campi extra dove la fonte li dà (osservazione, presenti, in attesa di ricovero, media 24h) | ogni 15 min | `/regioni/{area}/presidi` |
+| `data/aree/AAAA/MM/AAAA-MM-GG.csv` | Indicatori aggregati per area | ogni 15 min | `/regioni/{area}/presidi` (kpi) |
 | `data/grezzo/AAAA/MM/AAAA-MM-GG.csv` | Serie a ~10 minuti: in attesa per codice e totale in visita | ogni 12 ore (ultime 24h) | `/presidi/{slug}/storico?intervallo=24h` |
 | `data/orario/AAAA-MM.csv` | Medie orarie (colonna `n` = rilevazioni nell'ora) | recupero una tantum, 90 giorni | `/presidi/{slug}/storico?intervallo=90g` |
-| `data/anagrafica/presidi.csv` | Nome, comune, provincia, azienda, coordinate, classificazione (DEA) | ogni 30 min | `/regioni/{area}/presidi` |
+| `data/anagrafica/presidi.csv` | Nome, comune, provincia, azienda, coordinate, classificazione (DEA) | ogni 15 min | `/regioni/{area}/presidi` |
 | `data/derivati/` | Tasso di affollamento (vedi sotto) | ogni giorno | calcolato da `analisi/affollamento.py` |
 
 L'API conserva il dato grezzo solo per **48 ore**, poi tiene soltanto le medie orarie per 90 giorni. Per questo la serie grezza va scaricata almeno una volta al giorno.
@@ -71,11 +71,11 @@ Cautele:
 
 Due GitHub Action salvano i dati direttamente nel repository:
 
-- `snapshot.yml`: ogni 30 minuti
+- `snapshot.yml`: ogni 15 minuti
 - `storico.yml`: ogni 12 ore, modalità `grezzo`. Si può lanciare a mano da *Actions → Serie storica → Run workflow*, anche in modalità `orario` per riscaricare i 90 giorni.
 - `affollamento.yml`: ogni giorno alle 06:10 UTC ricalcola i dati derivati
 
-Il repository è pubblico, quindi i minuti di Actions sono illimitati. Se torna privato, il piano gratuito ne include 2.000 al mese e questa configurazione ne usa circa 1.700.
+Il repository è pubblico, quindi i minuti di Actions sono illimitati. Se torna privato bisogna tornare a una fotografia ogni 30 minuti: il piano gratuito include 2.000 minuti al mese e ogni 15 minuti ne servirebbero circa 3.100.
 
 ## Uso in locale
 
