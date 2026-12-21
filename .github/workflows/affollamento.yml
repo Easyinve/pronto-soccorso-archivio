@@ -1,0 +1,27 @@
+name: Tasso di affollamento
+
+on:
+  schedule:
+    # ogni giorno dopo il download della serie storica delle 05:20 UTC
+    - cron: "10 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archivio
+  cancel-in-progress: false
+
+jobs:
+  affollamento:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa pandas
+        run: pip install --quiet pandas
+      - name: Calcola il tasso di affollamento
+        run: python3 analisi/affollamento.py
+      - name: Salva nel repository
+        run: bash scripts/commit.sh "Tasso di affollamento $(date -u +%Y-%m-%d)"

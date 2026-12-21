@@ -31,6 +31,16 @@ GIORNI = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"]
 SOGLIA = 20  # persone in attesa oltre cui un'ora conta come "affollata"
 
 
+def presidi_senza_visita() -> set[int]:
+    """Presidi per cui le fotografie non riportano mai il numero di persone in visita."""
+    file = list((DATA / "snapshot").rglob("*.csv"))
+    if not file:
+        return set()
+    s = pd.concat(pd.read_csv(f, usecols=["id", "in_visita_totale"]) for f in file)
+    pubblicato = s.groupby("id")["in_visita_totale"].apply(lambda x: x.notna().any())
+    return set(pubblicato[~pubblicato].index)
+
+
 def carica_serie() -> pd.DataFrame:
     parti = []
     orario = list((DATA / "orario").glob("*.csv"))
@@ -51,6 +61,9 @@ def carica_serie() -> pd.DataFrame:
     df["fonte"] = df.get("fonte", pd.Series(index=df.index)).fillna("orario")
     # dove esistono entrambe, la serie grezza ricalcolata ha la precedenza
     df = df.sort_values("fonte").drop_duplicates(["id", "t"], keep="first")
+    # alcune fonti (Bolzano, Romagna) non pubblicano chi è in visita: la serie storica riporta 0,
+    # che va trattato come dato mancante
+    df.loc[df["id"].isin(presidi_senza_visita()), "in_visita_totale"] = float("nan")
     df["locale"] = df["t"].dt.tz_convert("Europe/Rome")
     df["giorno"] = df["locale"].dt.date
     df["ora"] = df["locale"].dt.hour
