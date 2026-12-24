@@ -1,343 +1,343 @@
 rilevato_il,ora_locale,regione,id,nome_breve,provincia,stale,attesa_totale,in_visita_totale,presenti,capacita_rif,tasso_affollamento,rapporto_attesa_visita,solo_attesa
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,71,Pronto Soccorso Ospedale Maggiore Ortopedico Bologna,BO,0,10.0,13.0,23.0,22.0,104.5,0.77,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,47,Pronto Soccorso San Bonifacio,VR,0,26.0,43.0,69.0,68.47,100.8,0.6,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,98,Villa Scassi,GE,0,35.0,76.0,111.0,111.12,99.9,0.46,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,219,Ospedale Provinciale Saronno PS Generale,VA,0,12.0,21.0,33.0,34.17,96.6,0.57,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,40,Pronto Soccorso Vicenza,VI,0,26.0,60.0,86.0,90.07,95.5,0.43,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,90,Galliera,GE,0,6.0,82.0,88.0,96.0,91.7,0.07,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,88,Pronto Soccorso Riccione - Ospedale Ceccarini,RN,0,24.0,,24.0,26.3,91.3,,1
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,326,BUCCHERI LA FERLA,PA,0,23.0,30.0,53.0,58.33,90.9,0.77,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,115,Pronto Soccorso Cattinara,,0,10.0,52.0,62.0,68.67,90.3,0.19,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,23,Pronto Soccorso Dolo,VE,0,6.0,27.0,33.0,37.0,89.2,0.22,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,236,Ospedale Salvini Garbagnate PS Generale,MI,0,8.0,65.0,73.0,82.02,89.0,0.12,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,184,Ospedale Circolo Macchi Varese PS Generale,VA,0,9.0,83.0,92.0,103.66,88.8,0.11,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,298,Pol. Univ. A. Gemelli,RM,0,15.0,75.0,90.0,103.57,86.9,0.2,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,1,Pronto Soccorso Agordo,BL,0,1.0,7.0,8.0,9.33,85.7,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,174,Ospedale A. Manzoni Lecco PS Ostetrico,LC,0,4.0,0.0,4.0,4.67,85.7,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,195,Ospedale Di Erba PS Generale,CO,0,6.0,18.0,24.0,28.0,85.7,0.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,153,Cliniche Gavazzeni Humanitas  PS Generale,BG,0,7.0,25.0,32.0,37.33,85.7,0.28,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,164,Ist. Clinico Humanitas Rozzano PS Generale,MI,0,5.0,71.0,76.0,89.67,84.8,0.07,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,piemonte-vercelli,347,Vercelli,VC,0,4.0,39.0,43.0,51.19,84.0,0.1,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,255,Policlinico S.Marco Osio Sotto PS Generale,BG,0,6.0,22.0,28.0,33.33,84.0,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,171,Osp S. Pellegrino Castiglione PS Generale,MN,0,1.0,18.0,19.0,22.67,83.8,0.06,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,campania-fbf,341,OSPEDALE BUON CONSIGLIO,,0,19.0,18.0,37.0,44.33,83.5,1.06,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,127,Pronto Soccorso Tolmezzo,,0,2.0,27.0,29.0,35.3,82.2,0.07,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,87,Pronto Soccorso Ravenna - Ospedale Santa Maria delle Croci,RA,0,79.0,,79.0,96.83,81.6,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,63,Pronto soccorso Oculistico Trento — Oculistico,TN,0,3.0,2.0,5.0,6.17,81.0,1.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,194,Ospedale Di Circolo Rho PS Generale,MI,0,7.0,46.0,53.0,65.67,80.7,0.15,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,199,Ospedale Fatebenefratelli PS Generale,MI,0,6.0,28.0,34.0,42.35,80.3,0.21,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,158,IRCCS S. Raffaele PS Generale,MI,0,2.0,78.0,80.0,101.19,79.1,0.03,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-ferrara,105,Ospedale di Cona,FE,0,21.0,55.0,76.0,96.15,79.0,0.38,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,49,Pronto Soccorso AOUI Verona Osp. B.Roma,VR,0,11.0,24.0,35.0,45.0,77.8,0.46,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,12,Pronto Soccorso Policlinico Abano Terme,PD,0,7.0,21.0,28.0,36.29,77.2,0.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,185,Ospedale Civico Codogno PS Generale,LO,0,3.0,18.0,21.0,27.66,75.9,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,157,IRCCS Policlinico San Donato PS Generale,MI,0,4.0,27.0,31.0,41.0,75.6,0.15,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,50,Pronto Soccorso Casa di Cura Dott. Pederzoli,VR,0,14.0,19.0,33.0,44.0,75.0,0.74,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,246,Policlinico Milano PS Generale,MI,0,11.0,50.0,61.0,82.03,74.4,0.22,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,283,Cristo Re,RM,0,2.0,15.0,17.0,23.0,73.9,0.13,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,299,Pol. Univ. Tor Vergata,RM,0,16.0,34.0,50.0,68.34,73.2,0.47,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,95,Ospedale del Tigullio,GE,0,7.0,41.0,48.0,65.62,73.1,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,25,Pronto Soccorso Mirano,VE,0,6.0,28.0,34.0,46.66,72.9,0.21,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,130,Nuovo Ospedale Borgo S. Lorenzo,FI,0,3.0,18.0,21.0,28.89,72.7,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,175,Ospedale Bassini Cinisello PS Generale,MI,0,5.0,18.0,23.0,31.83,72.3,0.28,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,225,Ospedale S. Carlo Borromeo PS Generale,MI,0,5.0,51.0,56.0,77.66,72.1,0.1,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,264,Presidio Ospedaliero Cremona PS Generale,CR,0,4.0,45.0,49.0,68.05,72.0,0.09,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,101,Giovanni Borea,IM,0,3.0,29.0,32.0,44.48,71.9,0.1,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,222,Ospedale S. Anna Como PS Generale,CO,0,17.0,45.0,62.0,86.83,71.4,0.38,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,89,Pronto Soccorso Rimini - Ospedale Infermi,RN,0,47.0,,47.0,65.83,71.4,,1
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,131,Nuovo Ospedale di Prato S. Stefano,PO,0,11.0,119.0,130.0,182.05,71.4,0.09,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,123,Pronto Soccorso Pordenone,,0,8.0,28.0,36.0,50.63,71.1,0.29,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,220,Ospedale S. A. Abate Cantù PS Generale,CO,0,9.0,16.0,25.0,35.23,71.0,0.56,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,178,Ospedale C. Poma Mantova PS Generale,MN,0,11.0,31.0,42.0,59.33,70.8,0.35,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,202,Ospedale Galmarini Tradate PS Generale,VA,0,3.0,32.0,35.0,49.5,70.7,0.09,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,76,Pronto Soccorso Ospedale di Bentivoglio,BO,0,10.0,25.0,35.0,49.6,70.6,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,204,Ospedale L. Sacco PS Generale,MI,0,4.0,37.0,41.0,58.16,70.5,0.11,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,92,Evangelico,GE,0,3.0,20.0,23.0,33.0,69.7,0.15,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,128,Pronto Soccorso Udine,,0,9.0,48.0,57.0,82.33,69.2,0.19,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,15,Pronto Soccorso P.O. di Rovigo,RO,0,1.0,46.0,47.0,68.88,68.2,0.02,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,216,Ospedale Papa Giovanni XXIII PS Generale,BG,0,18.0,41.0,59.0,86.52,68.2,0.44,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,62,Pronto soccorso Ginecologico Trento — Ginecologico,TN,0,4.0,1.0,5.0,7.47,66.9,4.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,48,Punto Primo Intervento Malcesine,VR,0,0.0,1.0,1.0,1.5,66.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,28,Pronto Soccorso Portogruaro,VE,0,3.0,15.0,18.0,27.17,66.2,0.2,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,133,Ospedale San Jacopo,PT,0,10.0,51.0,61.0,92.39,66.0,0.2,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,valle-d-aosta,345,Aosta,AO,0,7.0,17.0,24.0,36.34,66.0,0.41,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,119,Pronto Soccorso Monfalcone,,0,3.0,19.0,22.0,33.47,65.7,0.16,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,186,Ospedale Civile Legnano PS Generale,MI,0,4.0,58.0,62.0,94.55,65.6,0.07,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,233,Ospedale S.L.Mandic Merate PS Generale,LC,0,5.0,15.0,20.0,30.5,65.6,0.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,70,Pronto Soccorso Ospedale Maggiore Generale Bologna,BO,0,32.0,32.0,64.0,98.59,64.9,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,7,Pronto Soccorso Camposampiero,PD,0,6.0,26.0,32.0,49.67,64.4,0.23,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,290,Madre G. Vannini,RM,0,4.0,17.0,21.0,32.67,64.3,0.24,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,78,Pronto Soccorso Ospedale di Loiano,BO,0,1.0,2.0,3.0,4.67,64.2,0.5,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,125,Pronto Soccorso San Vito al Tagliamento,,0,3.0,14.0,17.0,26.47,64.2,0.21,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,126,Pronto Soccorso Spilimbergo,,0,2.0,9.0,11.0,17.14,64.2,0.22,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,173,Ospedale A. Manzoni Lecco PS Generale,LC,0,11.0,29.0,40.0,62.42,64.1,0.38,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,183,Ospedale Circolo Busto Arsizio PS Generale,VA,0,8.0,33.0,41.0,64.39,63.7,0.24,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,83,Pronto Soccorso Cesena - Ospedale Bufalini,FC,0,30.0,,30.0,47.47,63.2,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,267,Presidio Ospedaliero Verbano PS Generale,VA,0,2.0,17.0,19.0,30.17,63.0,0.12,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,221,Ospedale S. A. Abate Gallarate PS Generale,VA,0,8.0,19.0,27.0,42.83,63.0,0.42,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,135,S. Giovanni di Dio Torregalli,FI,0,8.0,57.0,65.0,103.21,63.0,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,278,Belcolle,VT,0,11.0,26.0,37.0,59.0,62.7,0.42,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,57,Pronto Soccorso Generale Arco,TN,0,2.0,9.0,11.0,17.6,62.5,0.22,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,75,Pronto Soccorso Ospedale di Bazzano,BO,0,5.0,9.0,14.0,22.5,62.2,0.56,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,67,Pronto Soccorso Generale Policlinico S. Orsola Bologna,BO,0,20.0,37.0,57.0,91.67,62.2,0.54,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,86,Pronto Soccorso Lugo - Ospedale “Umberto I”,RA,0,23.0,,23.0,36.97,62.2,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,303,San Camillo De Lellis,RI,0,5.0,26.0,31.0,50.0,62.0,0.19,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,134,S. Maria Nuova Firenze,FI,0,0.0,39.0,39.0,63.0,61.9,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,300,Pol. Univ. Umberto I,RM,0,14.0,40.0,54.0,87.33,61.8,0.35,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,203,Ospedale L. Confalonieri Luino PS Generale,VA,0,0.0,15.0,15.0,24.33,61.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,8,Pronto Soccorso Cittadella,PD,0,1.0,25.0,26.0,42.17,61.7,0.04,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,228,Ospedale S. Maria d.S. Melzo PS Generale,MI,0,2.0,15.0,17.0,27.7,61.4,0.13,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,256,Pres Ospedaliero Montichiari PS Generale,BS,0,2.0,7.0,9.0,14.67,61.3,0.29,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,137,SS. Cosimo e Damiano Pescia,PT,0,7.0,26.0,33.0,53.89,61.2,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,239,Ospedale Uboldo Cernusco S.N. PS Generale,MI,0,1.0,19.0,20.0,32.66,61.2,0.05,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,116,Pronto Soccorso Gorizia,,0,5.0,15.0,20.0,32.67,61.2,0.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,30,Pronto Soccorso Sottomarina-Chioggia,VE,0,5.0,17.0,22.0,36.0,61.1,0.29,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,46,Pronto Soccorso Ospedale Classificato Sacro Cuore Don G. Calabria,VR,0,8.0,27.0,35.0,57.62,60.7,0.3,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,230,Ospedale S. Paolo PS Generale,MI,0,8.0,37.0,45.0,74.18,60.7,0.22,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,121,Pronto Soccorso Pediatrico Pordenone,,0,2.0,7.0,9.0,14.83,60.7,0.29,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,154,Fondazione Poliambulanza BS PS Generale,BS,0,3.0,42.0,45.0,74.66,60.3,0.07,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,168,Istituto Clinico Città Studi PS Generale,MI,0,7.0,12.0,19.0,31.83,59.7,0.58,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,188,Ospedale Civile Voghera PS Generale,PV,0,7.0,19.0,26.0,43.67,59.5,0.37,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,234,Ospedale SS Trinità Romano L. PS Generale,BG,0,2.0,9.0,11.0,18.5,59.5,0.22,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,136,S.M. Annunziata Bagno a Ripoli,FI,0,2.0,51.0,53.0,89.23,59.4,0.04,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,100,Sant'Agata,IM,0,2.0,20.0,22.0,37.5,58.7,0.1,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,120,Pronto Soccorso Palmanova,,0,2.0,16.0,18.0,31.0,58.1,0.12,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,243,Ospedale Vizzolo Predabissi PS Generale,MI,0,16.0,12.0,28.0,48.36,57.9,1.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,21,Pronto Soccorso Treviso,TV,0,21.0,32.0,53.0,91.5,57.9,0.66,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,41,Pronto soccorso Arzignano,VI,0,5.0,11.0,16.0,27.63,57.9,0.45,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,306,San Filippo Neri,RM,0,4.0,22.0,26.0,45.0,57.8,0.18,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,295,Ospedali Riuniti,RM,0,2.0,11.0,13.0,22.73,57.2,0.18,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,315,Sant'Anna,RM,0,1.0,13.0,14.0,24.5,57.1,0.08,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,334,M. SS. DELL'ALTO PETRALIA SOTTANA,PA,1,0.0,4.0,4.0,7.0,57.1,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,209,Ospedale Maggiore Lodi PS Generale,LO,0,7.0,27.0,34.0,59.66,57.0,0.26,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,176,Ospedale Bolognini Seriate PS Generale,BG,0,11.0,17.0,28.0,49.17,56.9,0.65,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,84,Pronto Soccorso Faenza,RA,0,17.0,,17.0,30.0,56.7,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,160,IRCCS San Gerardo PS Generale,MB,0,11.0,36.0,47.0,83.0,56.6,0.31,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,336,POLICLINICO PAOLO GIACCONE,PA,0,9.0,24.0,33.0,58.5,56.4,0.38,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,287,G. Battista Grassi,RM,0,11.0,16.0,27.0,48.0,56.2,0.69,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,311,San Pietro-FBF,RM,0,4.0,16.0,20.0,35.56,56.2,0.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,132,Ospedale S. Giuseppe Empoli,FI,0,3.0,53.0,56.0,100.05,56.0,0.06,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,26,Pronto Soccorso Ospedaliero e C.O. - Pronto Soccorso PO Mestre,VE,0,11.0,41.0,52.0,93.47,55.6,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,53,Pronto Soccorso Villafranca di Verona,VR,0,4.0,17.0,21.0,37.93,55.4,0.24,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,331,DEI BIANCHI CORLEONE,PA,0,0.0,7.0,7.0,12.66,55.3,0.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,322,A.R.N.A.S. CIVICO,PA,0,15.0,22.0,37.0,67.03,55.2,0.68,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,242,Ospedale Valduce PS Generale,CO,0,4.0,15.0,19.0,34.52,55.0,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,261,Presidio Ospedaliero Carate  PS Generale,MB,0,4.0,13.0,17.0,31.02,54.8,0.31,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-romagna,85,Pronto Soccorso Forlì - Ospedale Morgagni-Pierantoni,FC,0,25.0,,25.0,45.67,54.7,,1
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,333,G.F. INGRASSIA,PA,0,3.0,14.0,17.0,31.15,54.6,0.21,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,197,Ospedale Di Erba PS Pediatrico,CO,0,1.0,1.0,2.0,3.67,54.5,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,251,Policlinico S. Matteo Pavia PS Generale,PV,0,8.0,42.0,50.0,92.5,54.1,0.19,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,245,Ospedale di Broni e Stradella PS Generale,PV,0,2.0,8.0,10.0,18.5,54.1,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,254,Policlinico S. Matteo Pavia PS Pediatrico,PV,0,2.0,3.0,5.0,9.33,53.6,0.67,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,167,Istituto Clinico Beato Matteo PS Generale,PV,0,1.0,6.0,7.0,13.16,53.2,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,54,Pronto Soccorso e Trauma Center AOUI Verona Osp. B.Trento,VR,0,5.0,29.0,34.0,64.67,52.6,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,307,San Giovanni Addolorata,RM,0,6.0,22.0,28.0,53.36,52.5,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,249,Policlinico Monza PS Generale,MB,0,3.0,12.0,15.0,28.86,52.0,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,201,Ospedale G. Fornaroli Magenta PS Generale,MI,0,5.0,27.0,32.0,61.69,51.9,0.19,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,93,Ospedale Policlinico San Martino,GE,0,9.0,45.0,54.0,104.13,51.9,0.2,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,268,Presidio Ospedaliero Vimercate PS Generale,MB,0,9.0,28.0,37.0,71.34,51.9,0.32,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,122,Pronto Soccorso Pediatrico Udine,,0,1.0,7.0,8.0,15.48,51.7,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,317,Santa Maria Goretti,LT,0,4.0,23.0,27.0,52.55,51.4,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,58,Pronto Soccorso Generale Borgo,TN,0,1.0,8.0,9.0,17.5,51.4,0.12,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,campania-fbf,342,OSPEDALE S.CUORE DI GESU',BN,0,0.0,9.0,9.0,17.5,51.4,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,258,Presidio Ospedaliero Asola PS Generale,MN,0,2.0,3.0,5.0,9.84,50.8,0.67,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,330,CIVICO PARTINICO,PA,0,1.0,16.0,17.0,33.67,50.5,0.06,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,250,Policlinico Ponte San Pietro  PS Generale,BG,0,8.0,10.0,18.0,35.69,50.4,0.8,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,66,Pronto soccorso generale Rovereto,TN,0,4.0,15.0,19.0,37.67,50.4,0.27,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,111,San Candido,BZ,1,3.0,,3.0,6.0,50.0,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,235,Ospedale SS. Annunziata Varzi PS Generale,PV,0,1.0,1.0,2.0,4.0,50.0,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,301,Policlinico Casilino,RM,0,27.0,7.0,34.0,68.21,49.8,3.86,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,318,Santa Scolastica,FR,0,4.0,13.0,17.0,34.18,49.7,0.31,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,265,Presidio Ospedaliero Gardone  PS Generale,BS,0,1.0,9.0,10.0,20.17,49.6,0.11,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,61,Pronto soccorso Generale Trento,TN,0,17.0,24.0,41.0,83.17,49.3,0.71,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,36,Pronto Soccorso Noventa Vicentina,VI,0,2.0,5.0,7.0,14.33,48.8,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,180,Ospedale Ca' Granda Niguarda  PS Generale,MI,0,8.0,37.0,45.0,93.5,48.1,0.22,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,152,Clin. S.Carlo Paderno Dugnano PS Generale,MI,0,1.0,14.0,15.0,31.5,47.6,0.07,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,270,Presidio Ospedaliero di Desio PS Generale,MB,0,2.0,26.0,28.0,59.16,47.3,0.08,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,257,Pres. Ospedaliero Città Sesto PS Generale,MI,0,2.0,11.0,13.0,27.5,47.3,0.18,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,323,A.R.N.A.S. CIVICO PEDIATRICO,PA,0,4.0,10.0,14.0,29.84,46.9,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,211,Ospedale Montecchi PS Generale,MN,0,0.0,7.0,7.0,15.0,46.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,177,Ospedale C. Ondoli  Angera PS Generale,VA,0,1.0,6.0,7.0,15.0,46.7,0.17,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,96,Sant’Andrea,SP,0,2.0,17.0,19.0,40.79,46.6,0.12,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,2,Pronto Soccorso Belluno,BL,0,4.0,11.0,15.0,32.16,46.6,0.36,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,19,Pronto Soccorso Montebelluna,TV,0,4.0,17.0,21.0,45.34,46.3,0.24,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,313,Sandro Pertini,RM,0,5.0,16.0,21.0,45.33,46.3,0.31,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,312,San Sebastiano Martire,RM,0,7.0,3.0,10.0,22.0,45.5,2.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,156,IRCCS Multimedica Sesto PS Generale,MI,0,0.0,10.0,10.0,22.11,45.2,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,59,Pronto Soccorso Generale Cles,TN,0,4.0,6.0,10.0,22.14,45.2,0.67,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,309,San Giovanni di Dio,LT,0,1.0,4.0,5.0,11.05,45.2,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,294,Ospedale dei Castelli,RM,0,4.0,13.0,17.0,37.67,45.1,0.31,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,124,Pronto Soccorso San Daniele,,0,2.0,12.0,14.0,31.13,45.0,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,269,Presidio Ospedaliero di Chiari PS Generale,BS,0,4.0,14.0,18.0,40.17,44.8,0.29,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,151,Centro Cardiologico Monzino PS Cardiologico,MI,0,2.0,5.0,7.0,15.66,44.7,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,74,Pronto Soccorso Ospedale San Giovanni in Persiceto,BO,0,2.0,12.0,14.0,31.33,44.7,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,305,San Carlo di Nancy,RM,0,3.0,10.0,13.0,29.5,44.1,0.3,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,37,Pronto Soccorso Santorso,VI,0,5.0,13.0,18.0,40.83,44.1,0.38,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,319,Santissima Trinita',FR,0,2.0,9.0,11.0,25.0,44.0,0.22,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,329,CIMINO TERMINI IMERESE,PA,0,1.0,12.0,13.0,29.81,43.6,0.08,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,288,I.C.O.T.,LT,0,5.0,0.0,5.0,11.5,43.5,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,114,Pronto Soccorso Burlo,,0,0.0,6.0,6.0,13.83,43.4,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,10,Pronto Soccorso Pediatrico Azienda Ospedaliera di Padova,PD,0,0.0,10.0,10.0,23.34,42.8,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,35,Pronto Soccorso Bassano del Grappa,VI,0,11.0,14.0,25.0,58.47,42.8,0.79,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,29,Pronto Soccorso San Donà di Piave,VE,0,5.0,10.0,15.0,35.3,42.5,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,238,Ospedale Treviglio Caravaggio PS Generale,BG,0,7.0,13.0,20.0,47.16,42.4,0.54,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,44,Pronto Soccorso Bussolengo,VR,0,2.0,4.0,6.0,14.3,42.0,0.5,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-ferrara,104,Ospedale Cento,FE,0,2.0,8.0,10.0,24.0,41.7,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,14,Pronto Soccorso P.O. di Adria,RO,0,0.0,9.0,9.0,21.63,41.6,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,187,Ospedale Civile Vigevano PS Generale,PV,0,2.0,15.0,17.0,41.0,41.5,0.13,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,218,Ospedale Pieve Di Coriano PS Generale,MN,0,3.0,6.0,9.0,21.83,41.2,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,27,Pronto Soccorso Ospedaliero e CO - PO Venezia,VE,0,2.0,12.0,14.0,34.13,41.0,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,73,Pronto Soccorso Ospedale Maggiore Pediatrico Bologna,BO,0,0.0,5.0,5.0,12.34,40.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,208,Ospedale Maggiore Crema PS Generale,CR,0,4.0,16.0,20.0,49.55,40.4,0.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,107,Bolzano,BZ,0,23.0,,23.0,57.31,40.1,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,214,Ospedale Moriggia P. Gravedona PS Generale,CO,0,1.0,4.0,5.0,12.5,40.0,0.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,327,CERVELLO,PA,0,6.0,0.0,6.0,15.02,39.9,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,102,Santa Corona,SV,0,7.0,10.0,17.0,42.83,39.7,0.7,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,281,Citta' di Aprilia,LT,0,1.0,11.0,12.0,30.23,39.7,0.09,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,24,Pronto Soccorso Jesolo,VE,0,3.0,0.0,3.0,7.67,39.1,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,piemonte-vercelli,346,Borgosesia,VC,0,2.0,6.0,8.0,20.52,39.0,0.33,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,289,L. Parodi Delfino,RM,0,3.0,5.0,8.0,20.86,38.4,0.6,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-ferrara,106,Ospedale Del Delta,FE,0,4.0,4.0,8.0,21.0,38.1,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,310,San Paolo,RM,0,0.0,13.0,13.0,34.5,37.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,51,Pronto Soccorso Ostetrico-Ginecologico AOUI Verona Osp. B.Trento,VR,0,1.0,2.0,3.0,8.0,37.5,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,224,Ospedale S. Anna Como PS Pediatrico,CO,0,3.0,1.0,4.0,10.67,37.5,3.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,226,Ospedale S. Giovanni Bianco PS Generale,BG,0,3.0,2.0,5.0,13.33,37.5,1.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,172,Osp SS Capitanio Gerosa Lovere PS Generale,BG,0,1.0,4.0,5.0,13.69,36.5,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,206,Ospedale M.O. Locatelli Piario PS Generale,BG,0,2.0,4.0,6.0,16.5,36.4,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,39,Pronto Soccorso Santorso Pediatrico,VI,0,1.0,1.0,2.0,5.5,36.4,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,320,Santissimo Gonfalone,RM,0,2.0,4.0,6.0,16.67,36.0,0.5,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,97,San Bartolomeo,SP,0,4.0,8.0,12.0,33.29,36.0,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,266,Presidio Ospedaliero Oglio Po PS Generale,CR,0,3.0,6.0,9.0,25.05,35.9,0.5,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,339,V. EMANUELE II CASTELVETRANO,TP,0,3.0,5.0,8.0,22.5,35.6,0.6,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,335,PAOLO BORSELLINO MARSALA,TP,0,3.0,7.0,10.0,28.17,35.5,0.43,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,262,Presidio Ospedaliero Civili BS PS Generale,BS,0,6.0,22.0,28.0,79.5,35.2,0.27,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,6,Pronto Soccorso Azienda Ospedaliera di Padova,PD,0,16.0,16.0,32.0,91.33,35.0,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,213,Ospedale Morelli Sondalo PS Generale,SO,0,0.0,4.0,4.0,11.5,34.8,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,241,Ospedale Valcamonica Esine PS Generale,BS,0,3.0,6.0,9.0,26.0,34.6,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,42,Pronto soccorso Valdagno,VI,0,1.0,4.0,5.0,14.66,34.1,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,16,Pronto Soccorso P.O. di Trecenta,RO,0,3.0,1.0,4.0,11.83,33.8,3.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,182,Ospedale Chiavenna PS Generale,SO,0,1.0,1.0,2.0,6.0,33.3,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,215,Ospedale P. Fenaroli Alzano L. PS Generale,BG,0,2.0,5.0,7.0,21.17,33.1,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,3,Pronto Soccorso Feltre,BL,0,2.0,8.0,10.0,30.17,33.1,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,227,Ospedale S. Giuseppe  PS Generale,MI,0,0.0,10.0,10.0,30.33,33.0,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,280,Campus Biomedico,RM,0,7.0,7.0,14.0,42.66,32.8,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,273,A. Fiorini,LT,0,2.0,7.0,9.0,27.67,32.5,0.29,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,99,Saint Charles,IM,0,0.0,5.0,5.0,15.5,32.3,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,297,Padre Pio,RM,0,2.0,7.0,9.0,28.17,31.9,0.29,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,18,Pronto Soccorso Conegliano,TV,0,3.0,12.0,15.0,47.81,31.4,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,302,San Benedetto,FR,0,1.0,4.0,5.0,16.06,31.1,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,162,Ist. Clinico  S. Anna Brescia PS Generale,BS,0,2.0,5.0,7.0,22.51,31.1,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,9,Pronto Soccorso Ospedale Sant'Antonio,PD,0,6.0,6.0,12.0,38.76,31.0,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,94,San Paolo,SV,0,1.0,13.0,14.0,45.33,30.9,0.08,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,20,Pronto Soccorso Oderzo,TV,0,2.0,5.0,7.0,22.63,30.9,0.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,292,Ospedale Civile,VT,0,1.0,0.0,1.0,3.25,30.8,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,200,Ospedale Fatebenefratelli PS Oftalmico,MI,0,7.0,2.0,9.0,29.66,30.3,3.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,274,Andosilla,VT,0,2.0,2.0,4.0,13.33,30.0,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,170,Livigno Punto di Primo Intervento,SO,0,0.0,1.0,1.0,3.34,29.9,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,193,Ospedale Desenzano PS Generale,BS,0,5.0,7.0,12.0,41.19,29.1,0.71,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,150,Casa Cura Mater D. Castellanza PS Generale,VA,0,3.0,7.0,10.0,34.52,29.0,0.43,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,285,F. Spaziani,FR,0,6.0,9.0,15.0,52.23,28.7,0.67,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,43,Punto Primo Intervento Lonigo,VI,0,0.0,1.0,1.0,3.5,28.6,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,321,Santo Spirito,RM,0,1.0,7.0,8.0,28.0,28.6,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,217,Ospedale Papa Giovanni XXIII PS Ostetrico Ginecologico,BG,0,1.0,1.0,2.0,7.0,28.6,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,emilia-romagna-ferrara,103,Ospedale Argenta,FE,0,0.0,4.0,4.0,14.0,28.6,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,284,Dono Svizzero,LT,0,3.0,7.0,10.0,35.5,28.2,0.43,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,190,Ospedale Dei Bambini BS PS Pediatrico,BS,0,1.0,6.0,7.0,25.19,27.8,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,210,Ospedale Manerbio PS Generale,BS,0,1.0,10.0,11.0,39.85,27.6,0.1,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,110,Merano,BZ,0,9.0,,9.0,32.67,27.5,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,13,Pronto Soccorso Casa di Cura Madonna della Salute,RO,0,0.0,5.0,5.0,18.33,27.3,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,163,Ist. Clinico Città di Brescia  PS Generale,BS,0,1.0,4.0,5.0,18.33,27.3,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,260,Presidio Ospedaliero Buzzi PS Pediatrico,MI,0,3.0,3.0,6.0,22.03,27.2,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,332,FONDAZIONE GIGLIO CEFALÙ,PA,0,1.0,7.0,8.0,30.0,26.7,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,72,Pronto Soccorso Ospedale Maggiore Ostetrico Bologna,BO,0,1.0,1.0,2.0,7.5,26.7,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,205,Ospedale La Memoria Gavardo PS Generale,BS,0,1.0,7.0,8.0,30.16,26.5,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,68,Pronto Soccorso Istituto Ortopedico Rizzoli,BO,0,7.0,5.0,12.0,45.47,26.4,1.4,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,179,Ospedale C. Poma Mantova PS Pediatrico,MN,0,1.0,2.0,3.0,11.5,26.1,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,282,Coniugi Bernardini,RM,0,1.0,4.0,5.0,19.17,26.1,0.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,337,S. ANTONIO ABATE TRAPANI,TP,0,1.0,6.0,7.0,27.82,25.2,0.17,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,toscana-centro,129,L. Pacini S. Marcello P.se,PT,0,0.0,1.0,1.0,4.0,25.0,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,316,Sant'Eugenio,RM,0,5.0,6.0,11.0,44.1,24.9,0.83,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,207,Ospedale Macedonio Melloni PS Ostetrico Ginecologico Pediatrico,MI,0,1.0,1.0,2.0,8.16,24.5,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,113,Vipiteno,BZ,0,2.0,,2.0,8.17,24.5,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,291,Oftalmico,RM,0,5.0,4.0,9.0,37.5,24.0,1.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,338,SAN VITO E SANTO SPIRITO ALCAMO,TP,0,1.0,4.0,5.0,20.83,24.0,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,271,Presidio Ospedaliero di Iseo PS Generale,BS,0,0.0,3.0,3.0,12.68,23.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,304,San Camillo-Forlanini,RM,0,5.0,8.0,13.0,55.23,23.5,0.62,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,263,Presidio Ospedaliero Civili BS PS Ostetrico - Ginecologico,BS,0,0.0,2.0,2.0,8.66,23.1,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,81,Pronto Soccorso Ostetrico Ginecologico Policlinico Malpighi Bologna,BO,0,2.0,0.0,2.0,8.67,23.1,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,308,San Giovanni Evangelista,RM,0,1.0,7.0,8.0,35.0,22.9,0.14,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,314,Sant'Andrea,RM,0,3.0,6.0,9.0,39.5,22.8,0.5,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,324,ABELE AJELLO MAZARA,TP,0,3.0,2.0,5.0,22.09,22.6,1.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,155,IRCCS Galeazzi – Sant’Ambrogio PS Generale,MI,0,0.0,8.0,8.0,35.5,22.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,4,Pronto Soccorso Pieve di Cadore,BL,0,2.0,0.0,2.0,9.0,22.2,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,117,Pronto Soccorso Latisana,,0,1.0,4.0,5.0,23.0,21.7,0.25,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,275,Aurelia Hospital,RM,0,0.0,6.0,6.0,28.91,20.8,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,17,Pronto Soccorso Castelfranco Veneto,TV,0,1.0,6.0,7.0,33.8,20.7,0.17,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,192,Ospedale Del Ponte PS Pediatrico,VA,0,0.0,3.0,3.0,14.66,20.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,34,Pronto Soccorso Asiago,VI,0,1.0,1.0,2.0,10.17,19.7,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,108,Bressanone,BZ,0,4.0,,4.0,20.83,19.2,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,237,Ospedale Sondrio PS Generale,SO,0,1.0,5.0,6.0,31.33,19.2,0.2,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,247,Policlinico Milano PS Ostetrico Ginecologico,MI,0,0.0,3.0,3.0,15.66,19.2,0.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,112,Silandro,BZ,0,2.0,,2.0,10.74,18.6,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,286,FBF-Gemelli Isola Tiberina,RM,0,2.0,2.0,4.0,23.0,17.4,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,240,Ospedale Valcamonica Edolo PS Generale,BS,0,0.0,1.0,1.0,6.0,16.7,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,212,Ospedale Morbegno Punto di Primo Intervento,SO,0,0.0,1.0,1.0,6.04,16.6,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,166,Istituto Auxologico San Luca PS Cardiologico,MI,0,0.0,2.0,2.0,12.33,16.2,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,22,Pronto Soccorso Vittorio Veneto,TV,0,0.0,3.0,3.0,18.67,16.1,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,169,Istituto Clinico S.Rocco Ome PS Generale,BS,0,1.0,1.0,2.0,12.5,16.0,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,296,P. Colombo,RM,0,4.0,0.0,4.0,25.06,16.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,223,Ospedale S. Anna Como PS Ostetrico-Ginecologico,CO,0,1.0,0.0,1.0,6.33,15.8,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,liguria,91,Gaslini - Pediatrico,GE,0,2.0,2.0,4.0,25.83,15.5,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,277,Bambino Gesu' Palidoro,RM,0,1.0,2.0,3.0,19.66,15.3,0.5,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,140,Castrovillari,CS,0,1.0,4.0,5.0,33.02,15.1,0.25,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,328,CERVELLO PEDIATRICO,PA,0,1.0,0.0,1.0,6.67,15.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,181,Ospedale Ca' Granda Niguarda  PS Ostetrico,MI,0,1.0,0.0,1.0,7.04,14.2,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,276,Bambino Gesu',RM,0,3.0,3.0,6.0,43.0,14.0,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,259,Presidio Ospedaliero Buzzi PS Ostetrico,MI,0,1.0,0.0,1.0,7.36,13.6,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,325,B. NAGAR PANTELLERIA,TP,0,0.0,1.0,1.0,7.5,13.3,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,161,IRCCS San Gerardo PS Ostetrico,MB,0,1.0,0.0,1.0,7.86,12.7,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,146,San Giovanni in Fiore,CS,1,0.0,1.0,1.0,8.0,12.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,189,Ospedale Cuggiono PS Generale,MI,0,1.0,1.0,2.0,16.33,12.2,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,60,Pronto soccorso Chirurgico-Traumatologico Trento — Chirurgico-Traumatologico,TN,0,1.0,1.0,2.0,17.31,11.6,1.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,palermo-trapani,340,VILLA SOFIA,PA,0,2.0,0.0,2.0,17.35,11.5,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,147,Trebisacce,CS,1,0.0,1.0,1.0,10.0,10.0,0.0,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,bolzano,109,Brunico,BZ,1,2.0,,2.0,20.17,9.9,,1
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,149,CTO Traumatologico Ortopedico  PS Ortopedico/Traumatologico,MI,0,1.0,1.0,2.0,20.16,9.9,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,64,Pronto soccorso Pediatrico Trento — Pediatrico,TN,0,0.0,1.0,1.0,10.17,9.8,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,165,Ist. Ortopedico Gaetano Pini PS Traumatologico,MI,0,0.0,3.0,3.0,31.7,9.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,69,Pronto Soccorso Oculistico Policlinico Malpighi Bologna,BO,0,1.0,0.0,1.0,10.67,9.4,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,56,Pronto Soccorso Cavalese,TN,0,0.0,1.0,1.0,10.67,9.4,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,141,Cetraro,CS,0,1.0,1.0,2.0,21.18,9.4,1.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,82,Pronto Soccorso Pediatrico Policlinico Malpighi Bologna,BO,0,0.0,1.0,1.0,11.33,8.8,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,293,Ospedale Civile,VT,0,0.0,1.0,1.0,12.33,8.1,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,trento,65,Pronto soccorso Tione,TN,0,0.0,1.0,1.0,12.33,8.1,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,145,Rossano,CS,1,2.0,0.0,2.0,25.66,7.8,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,79,Pronto Soccorso Ospedale di Porretta Terme,BO,0,0.0,1.0,1.0,13.67,7.3,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,248,Policlinico Milano PS Pediatrico - De Marchi,MI,0,1.0,0.0,1.0,15.2,6.6,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,279,C.T.O. Andrea Alesini,RM,0,1.0,0.0,1.0,15.83,6.3,,0
-2026-12-23T07:10:00Z,2026-12-23 08:10,friuli-venezia-giulia,118,Pronto Soccorso Maggiore,,0,0.0,1.0,1.0,17.5,5.7,0.0,0
-2026-12-22T20:50:00Z,2026-12-22 21:50,calabria-cosenza,143,Paola,CS,1,0.0,1.0,1.0,22.0,4.5,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,32,Punto Primo Intervento Caorle,VE,0,0.0,0.0,0.0,1.0,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,159,IRCCS S. Raffaele PS Ostetrico,MI,0,0.0,0.0,0.0,3.67,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,52,Pronto Soccorso Pediatrico AOUI Verona Osp. B.Trento,VR,0,0.0,0.0,0.0,13.67,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,5,Punto Primo Intervento Auronzo,BL,0,0.0,0.0,0.0,1.0,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,33,Punto Primo Intervento Cavallino,VE,0,0.0,0.0,0.0,1.17,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,38,Pronto Soccorso Santorso Ginecologico,VI,0,0.0,0.0,0.0,1.17,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,244,Ospedale Vizzolo Predabissi PS Ostetrico,MI,0,0.0,0.0,0.0,2.66,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lazio,272,A. Angelucci,RM,0,0.0,0.0,0.0,11.38,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,253,Policlinico S. Matteo Pavia PS Ostetrico,PV,0,0.0,0.0,0.0,6.5,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,138,Acri,CS,1,0.0,0.0,0.0,10.58,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,139,Cariati,CS,1,0.0,0.0,0.0,13.1,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,252,Policlinico S. Matteo Pavia PS Oculistico,PV,0,0.0,0.0,0.0,5.69,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,232,Ospedale S. Paolo PS Odontoiatrico,MI,0,0.0,0.0,0.0,7.5,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,231,Ospedale S. Paolo PS Ginecologico,MI,0,0.0,0.0,0.0,4.17,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,229,Ospedale S. Maria d.S. Melzo PS Ostetrico,MI,0,0.0,0.0,0.0,2.33,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,191,Ospedale Del Ponte PPI Ostetrico Ginecologico,VA,0,0.0,0.0,0.0,7.83,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,196,Ospedale Di Erba PS Ginecologico,CO,0,0.0,0.0,0.0,1.0,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,lombardia,198,Ospedale Erba Renaldi Menaggio PS Generale,CO,0,0.0,0.0,0.0,5.0,0.0,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,31,Punto Primo Intervento Bibione,VE,0,0.0,0.0,0.0,,,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,veneto,11,Pronto Soccorso Piove di Sacco,PD,0,0.0,0.0,0.0,,,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,calabria-cosenza,142,Corigliano,CS,1,0.0,3.0,3.0,,,0.0,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,campania-caserta,343,Caserta,CE,0,,60.0,,,,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,77,Pronto Soccorso Ospedale di Budrio,BO,0,0.0,0.0,0.0,,,,0
-2026-12-23T07:20:00Z,2026-12-23 08:20,emilia-romagna-bologna,80,Pronto Soccorso Ospedale di Vergato,BO,0,0.0,0.0,0.0,,,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,184,Ospedale Circolo Macchi Varese PS Generale,VA,0,15.0,81.0,96.0,103.66,92.6,0.19,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,267,Presidio Ospedaliero Verbano PS Generale,VA,0,2.0,24.0,26.0,30.17,86.2,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,119,Pronto Soccorso Monfalcone,,0,5.0,23.0,28.0,33.47,83.7,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,85,Pronto Soccorso Forlì - Ospedale Morgagni-Pierantoni,FC,0,37.0,,37.0,45.67,81.0,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,24,Pronto Soccorso Jesolo,VE,0,2.0,4.0,6.0,7.67,78.2,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,133,Ospedale San Jacopo,PT,0,16.0,56.0,72.0,92.39,77.9,0.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,134,S. Maria Nuova Firenze,FI,0,1.0,47.0,48.0,63.0,76.2,0.02,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,90,Galliera,GE,0,2.0,71.0,73.0,96.0,76.0,0.03,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,185,Ospedale Civico Codogno PS Generale,LO,0,3.0,18.0,21.0,27.66,75.9,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,168,Istituto Clinico Città Studi PS Generale,MI,0,2.0,22.0,24.0,31.83,75.4,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,76,Pronto Soccorso Ospedale di Bentivoglio,BO,0,12.0,25.0,37.0,49.6,74.6,0.48,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,131,Nuovo Ospedale di Prato S. Stefano,PO,0,12.0,122.0,134.0,182.05,73.6,0.1,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,campania-fbf,341,OSPEDALE BUON CONSIGLIO,,0,18.0,14.0,32.0,44.33,72.2,1.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,95,Ospedale del Tigullio,GE,0,6.0,41.0,47.0,65.62,71.6,0.15,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,334,M. SS. DELL'ALTO PETRALIA SOTTANA,PA,0,0.0,5.0,5.0,7.0,71.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,13,Pronto Soccorso Casa di Cura Madonna della Salute,RO,0,3.0,10.0,13.0,18.33,70.9,0.3,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,135,S. Giovanni di Dio Torregalli,FI,0,11.0,62.0,73.0,103.21,70.7,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,290,Madre G. Vannini,RM,0,3.0,20.0,23.0,32.67,70.4,0.15,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,86,Pronto Soccorso Lugo - Ospedale “Umberto I”,RA,0,26.0,,26.0,36.97,70.3,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-ferrara,105,Ospedale di Cona,FE,0,15.0,52.0,67.0,96.15,69.7,0.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,34,Pronto Soccorso Asiago,VI,0,0.0,7.0,7.0,10.17,68.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,136,S.M. Annunziata Bagno a Ripoli,FI,0,4.0,57.0,61.0,89.23,68.4,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,15,Pronto Soccorso P.O. di Rovigo,RO,0,3.0,44.0,47.0,68.88,68.2,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,93,Ospedale Policlinico San Martino,GE,0,11.0,60.0,71.0,104.13,68.2,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,222,Ospedale S. Anna Como PS Generale,CO,0,13.0,46.0,59.0,86.83,67.9,0.28,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,74,Pronto Soccorso Ospedale San Giovanni in Persiceto,BO,0,4.0,17.0,21.0,31.33,67.0,0.24,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,202,Ospedale Galmarini Tradate PS Generale,VA,0,3.0,30.0,33.0,49.5,66.7,0.1,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,48,Punto Primo Intervento Malcesine,VR,0,1.0,0.0,1.0,1.5,66.7,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,298,Pol. Univ. A. Gemelli,RM,0,4.0,65.0,69.0,103.57,66.6,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,186,Ospedale Civile Legnano PS Generale,MI,0,10.0,53.0,63.0,94.55,66.6,0.19,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,205,Ospedale La Memoria Gavardo PS Generale,BS,0,6.0,14.0,20.0,30.16,66.3,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,320,Santissimo Gonfalone,RM,0,0.0,11.0,11.0,16.67,66.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,87,Pronto Soccorso Ravenna - Ospedale Santa Maria delle Croci,RA,0,63.0,,63.0,96.83,65.1,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,293,Ospedale Civile,VT,0,2.0,6.0,8.0,12.33,64.9,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,158,IRCCS S. Raffaele PS Generale,MI,0,1.0,64.0,65.0,101.19,64.2,0.02,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,297,Padre Pio,RM,0,1.0,17.0,18.0,28.17,63.9,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,92,Evangelico,GE,0,1.0,20.0,21.0,33.0,63.6,0.05,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,50,Pronto Soccorso Casa di Cura Dott. Pederzoli,VR,0,5.0,23.0,28.0,44.0,63.6,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,157,IRCCS Policlinico San Donato PS Generale,MI,0,2.0,24.0,26.0,41.0,63.4,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,128,Pronto Soccorso Udine,,0,4.0,48.0,52.0,82.33,63.2,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,255,Policlinico S.Marco Osio Sotto PS Generale,BG,0,3.0,18.0,21.0,33.33,63.0,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,47,Pronto Soccorso San Bonifacio,VR,0,7.0,36.0,43.0,68.47,62.8,0.19,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,127,Pronto Soccorso Tolmezzo,,0,1.0,21.0,22.0,35.3,62.3,0.05,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,115,Pronto Soccorso Cattinara,,0,3.0,39.0,42.0,68.67,61.2,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,322,A.R.N.A.S. CIVICO,PA,0,8.0,33.0,41.0,67.03,61.2,0.24,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,278,Belcolle,VT,0,2.0,34.0,36.0,59.0,61.0,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,124,Pronto Soccorso San Daniele,,0,2.0,17.0,19.0,31.13,61.0,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,194,Ospedale Di Circolo Rho PS Generale,MI,0,0.0,40.0,40.0,65.67,60.9,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,195,Ospedale Di Erba PS Generale,CO,0,3.0,14.0,17.0,28.0,60.7,0.21,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,245,Ospedale di Broni e Stradella PS Generale,PV,0,3.0,8.0,11.0,18.5,59.5,0.38,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,23,Pronto Soccorso Dolo,VE,0,3.0,19.0,22.0,37.0,59.5,0.16,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,246,Policlinico Milano PS Generale,MI,0,4.0,44.0,48.0,82.03,58.5,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,126,Pronto Soccorso Spilimbergo,,0,0.0,10.0,10.0,17.14,58.3,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,122,Pronto Soccorso Pediatrico Udine,,0,1.0,8.0,9.0,15.48,58.1,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,53,Pronto Soccorso Villafranca di Verona,VR,0,6.0,16.0,22.0,37.93,58.0,0.38,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,114,Pronto Soccorso Burlo,,0,0.0,8.0,8.0,13.83,57.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,333,G.F. INGRASSIA,PA,0,1.0,17.0,18.0,31.15,57.8,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,49,Pronto Soccorso AOUI Verona Osp. B.Roma,VR,0,7.0,19.0,26.0,45.0,57.8,0.37,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,98,Villa Scassi,GE,0,10.0,54.0,64.0,111.12,57.6,0.19,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,203,Ospedale L. Confalonieri Luino PS Generale,VA,0,1.0,13.0,14.0,24.33,57.5,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,285,F. Spaziani,FR,0,5.0,25.0,30.0,52.23,57.4,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,264,Presidio Ospedaliero Cremona PS Generale,CR,0,2.0,37.0,39.0,68.05,57.3,0.05,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,123,Pronto Soccorso Pordenone,,0,2.0,27.0,29.0,50.63,57.3,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,299,Pol. Univ. Tor Vergata,RM,0,9.0,30.0,39.0,68.34,57.1,0.3,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,58,Pronto Soccorso Generale Borgo,TN,0,2.0,8.0,10.0,17.5,57.1,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,321,Santo Spirito,RM,0,1.0,15.0,16.0,28.0,57.1,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,220,Ospedale S. A. Abate Cantù PS Generale,CO,0,4.0,16.0,20.0,35.23,56.8,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,225,Ospedale S. Carlo Borromeo PS Generale,MI,0,5.0,39.0,44.0,77.66,56.7,0.13,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,208,Ospedale Maggiore Crema PS Generale,CR,0,6.0,22.0,28.0,49.55,56.5,0.27,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,35,Pronto Soccorso Bassano del Grappa,VI,0,10.0,23.0,33.0,58.47,56.4,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,173,Ospedale A. Manzoni Lecco PS Generale,LC,0,10.0,25.0,35.0,62.42,56.1,0.4,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,236,Ospedale Salvini Garbagnate PS Generale,MI,0,5.0,41.0,46.0,82.02,56.1,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,36,Pronto Soccorso Noventa Vicentina,VI,0,4.0,4.0,8.0,14.33,55.8,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,70,Pronto Soccorso Ospedale Maggiore Generale Bologna,BO,0,27.0,28.0,55.0,98.59,55.8,0.96,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,180,Ospedale Ca' Granda Niguarda  PS Generale,MI,0,8.0,44.0,52.0,93.5,55.6,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,4,Pronto Soccorso Pieve di Cadore,BL,0,0.0,5.0,5.0,9.0,55.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,230,Ospedale S. Paolo PS Generale,MI,0,3.0,38.0,41.0,74.18,55.3,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,201,Ospedale G. Fornaroli Magenta PS Generale,MI,0,7.0,27.0,34.0,61.69,55.1,0.26,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,71,Pronto Soccorso Ospedale Maggiore Ortopedico Bologna,BO,0,2.0,10.0,12.0,22.0,54.5,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,308,San Giovanni Evangelista,RM,0,1.0,18.0,19.0,35.0,54.3,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,216,Ospedale Papa Giovanni XXIII PS Generale,BG,0,7.0,40.0,47.0,86.52,54.3,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,160,IRCCS San Gerardo PS Generale,MB,0,14.0,31.0,45.0,83.0,54.2,0.45,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,303,San Camillo De Lellis,RI,0,1.0,26.0,27.0,50.0,54.0,0.04,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,241,Ospedale Valcamonica Esine PS Generale,BS,0,5.0,9.0,14.0,26.0,53.8,0.56,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,25,Pronto Soccorso Mirano,VE,0,6.0,19.0,25.0,46.66,53.6,0.32,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,164,Ist. Clinico Humanitas Rozzano PS Generale,MI,0,0.0,48.0,48.0,89.67,53.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,67,Pronto Soccorso Generale Policlinico S. Orsola Bologna,BO,0,17.0,32.0,49.0,91.67,53.5,0.53,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,132,Ospedale S. Giuseppe Empoli,FI,0,8.0,45.0,53.0,100.05,53.0,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,171,Osp S. Pellegrino Castiglione PS Generale,MN,0,1.0,11.0,12.0,22.67,52.9,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,108,Bressanone,BZ,0,11.0,,11.0,20.83,52.8,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,219,Ospedale Provinciale Saronno PS Generale,VA,0,5.0,13.0,18.0,34.17,52.7,0.38,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,188,Ospedale Civile Voghera PS Generale,PV,0,1.0,22.0,23.0,43.67,52.7,0.05,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,12,Pronto Soccorso Policlinico Abano Terme,PD,0,1.0,18.0,19.0,36.29,52.4,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,120,Pronto Soccorso Palmanova,,0,0.0,16.0,16.0,31.0,51.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,28,Pronto Soccorso Portogruaro,VE,0,3.0,11.0,14.0,27.17,51.5,0.27,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,21,Pronto Soccorso Treviso,TV,0,19.0,28.0,47.0,91.5,51.4,0.68,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,40,Pronto Soccorso Vicenza,VI,0,11.0,35.0,46.0,90.07,51.1,0.31,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,153,Cliniche Gavazzeni Humanitas  PS Generale,BG,0,2.0,17.0,19.0,37.33,50.9,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,154,Fondazione Poliambulanza BS PS Generale,BS,0,5.0,33.0,38.0,74.66,50.9,0.15,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,257,Pres. Ospedaliero Città Sesto PS Generale,MI,0,2.0,12.0,14.0,27.5,50.9,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,piemonte-vercelli,347,Vercelli,VC,0,3.0,23.0,26.0,51.19,50.8,0.13,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,152,Clin. S.Carlo Paderno Dugnano PS Generale,MI,0,5.0,11.0,16.0,31.5,50.8,0.45,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,311,San Pietro-FBF,RM,0,1.0,17.0,18.0,35.56,50.6,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,7,Pronto Soccorso Camposampiero,PD,0,9.0,16.0,25.0,49.67,50.3,0.56,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,17,Pronto Soccorso Castelfranco Veneto,TV,0,3.0,14.0,17.0,33.8,50.3,0.21,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,111,San Candido,BZ,1,3.0,,3.0,6.0,50.0,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,336,POLICLINICO PAOLO GIACCONE,PA,0,3.0,26.0,29.0,58.5,49.6,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,199,Ospedale Fatebenefratelli PS Generale,MI,0,5.0,16.0,21.0,42.35,49.6,0.31,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,valle-d-aosta,345,Aosta,AO,0,6.0,12.0,18.0,36.34,49.5,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,163,Ist. Clinico Città di Brescia  PS Generale,BS,0,3.0,6.0,9.0,18.33,49.1,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,75,Pronto Soccorso Ospedale di Bazzano,BO,0,5.0,6.0,11.0,22.5,48.9,0.83,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,63,Pronto soccorso Oculistico Trento — Oculistico,TN,0,1.0,2.0,3.0,6.17,48.6,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,249,Policlinico Monza PS Generale,MB,0,0.0,14.0,14.0,28.86,48.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,261,Presidio Ospedaliero Carate  PS Generale,MB,0,5.0,10.0,15.0,31.02,48.4,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,295,Ospedali Riuniti,RM,0,2.0,9.0,11.0,22.73,48.4,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,204,Ospedale L. Sacco PS Generale,MI,0,2.0,26.0,28.0,58.16,48.1,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,26,Pronto Soccorso Ospedaliero e C.O. - Pronto Soccorso PO Mestre,VE,0,6.0,39.0,45.0,93.47,48.1,0.15,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,268,Presidio Ospedaliero Vimercate PS Generale,MB,0,7.0,27.0,34.0,71.34,47.7,0.26,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-ferrara,106,Ospedale Del Delta,FE,0,3.0,7.0,10.0,21.0,47.6,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,330,CIVICO PARTINICO,PA,0,1.0,15.0,16.0,33.67,47.5,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,223,Ospedale S. Anna Como PS Ostetrico-Ginecologico,CO,0,1.0,2.0,3.0,6.33,47.4,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,121,Pronto Soccorso Pediatrico Pordenone,,0,0.0,7.0,7.0,14.83,47.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,329,CIMINO TERMINI IMERESE,PA,0,3.0,11.0,14.0,29.81,47.0,0.27,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,307,San Giovanni Addolorata,RM,0,4.0,21.0,25.0,53.36,46.9,0.19,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,84,Pronto Soccorso Faenza,RA,0,14.0,,14.0,30.0,46.7,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,238,Ospedale Treviglio Caravaggio PS Generale,BG,0,4.0,18.0,22.0,47.16,46.6,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,96,Sant’Andrea,SP,0,1.0,18.0,19.0,40.79,46.6,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,310,San Paolo,RM,0,2.0,14.0,16.0,34.5,46.4,0.14,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,137,SS. Cosimo e Damiano Pescia,PT,0,1.0,24.0,25.0,53.89,46.4,0.04,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,242,Ospedale Valduce PS Generale,CO,0,4.0,12.0,16.0,34.52,46.3,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,326,BUCCHERI LA FERLA,PA,0,2.0,25.0,27.0,58.33,46.3,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,14,Pronto Soccorso P.O. di Adria,RO,0,1.0,9.0,10.0,21.63,46.2,0.11,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,233,Ospedale S.L.Mandic Merate PS Generale,LC,0,1.0,13.0,14.0,30.5,45.9,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,61,Pronto soccorso Generale Trento,TN,0,15.0,23.0,38.0,83.17,45.7,0.65,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,89,Pronto Soccorso Rimini - Ospedale Infermi,RN,0,30.0,,30.0,65.83,45.6,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,88,Pronto Soccorso Riccione - Ospedale Ceccarini,RN,0,12.0,,12.0,26.3,45.6,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,178,Ospedale C. Poma Mantova PS Generale,MN,0,5.0,22.0,27.0,59.33,45.5,0.23,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,125,Pronto Soccorso San Vito al Tagliamento,,0,1.0,11.0,12.0,26.47,45.3,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,262,Presidio Ospedaliero Civili BS PS Generale,BS,0,6.0,30.0,36.0,79.5,45.3,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,100,Sant'Agata,IM,0,3.0,14.0,17.0,37.5,45.3,0.21,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,99,Saint Charles,IM,0,2.0,5.0,7.0,15.5,45.2,0.4,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,183,Ospedale Circolo Busto Arsizio PS Generale,VA,0,6.0,23.0,29.0,64.39,45.0,0.26,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,300,Pol. Univ. Umberto I,RM,0,3.0,36.0,39.0,87.33,44.7,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,221,Ospedale S. A. Abate Gallarate PS Generale,VA,0,2.0,17.0,19.0,42.83,44.4,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,19,Pronto Soccorso Montebelluna,TV,0,5.0,15.0,20.0,45.34,44.1,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,79,Pronto Soccorso Ospedale di Porretta Terme,BO,0,0.0,6.0,6.0,13.67,43.9,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,187,Ospedale Civile Vigevano PS Generale,PV,0,1.0,17.0,18.0,41.0,43.9,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,317,Santa Maria Goretti,LT,0,0.0,23.0,23.0,52.55,43.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,46,Pronto Soccorso Ospedale Classificato Sacro Cuore Don G. Calabria,VR,0,5.0,20.0,25.0,57.62,43.4,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,338,SAN VITO E SANTO SPIRITO ALCAMO,TP,0,0.0,9.0,9.0,20.83,43.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,337,S. ANTONIO ABATE TRAPANI,TP,0,3.0,9.0,12.0,27.82,43.1,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,239,Ospedale Uboldo Cernusco S.N. PS Generale,MI,0,2.0,12.0,14.0,32.66,42.9,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,254,Policlinico S. Matteo Pavia PS Pediatrico,PV,0,1.0,3.0,4.0,9.33,42.9,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,116,Pronto Soccorso Gorizia,,0,1.0,13.0,14.0,32.67,42.9,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,101,Giovanni Borea,IM,0,2.0,17.0,19.0,44.48,42.7,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,210,Ospedale Manerbio PS Generale,BS,0,5.0,12.0,17.0,39.85,42.7,0.42,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,269,Presidio Ospedaliero di Chiari PS Generale,BS,0,3.0,14.0,17.0,40.17,42.3,0.21,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,306,San Filippo Neri,RM,0,1.0,18.0,19.0,45.0,42.2,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,97,San Bartolomeo,SP,0,6.0,8.0,14.0,33.29,42.1,0.75,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,250,Policlinico Ponte San Pietro  PS Generale,BG,0,4.0,11.0,15.0,35.69,42.0,0.36,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,54,Pronto Soccorso e Trauma Center AOUI Verona Osp. B.Trento,VR,0,9.0,18.0,27.0,64.67,41.8,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,315,Sant'Anna,RM,0,1.0,9.0,10.0,24.5,40.8,0.11,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,305,San Carlo di Nancy,RM,0,4.0,8.0,12.0,29.5,40.7,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,324,ABELE AJELLO MAZARA,TP,0,2.0,7.0,9.0,22.09,40.7,0.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,156,IRCCS Multimedica Sesto PS Generale,MI,0,0.0,9.0,9.0,22.11,40.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,176,Ospedale Bolognini Seriate PS Generale,BG,0,3.0,17.0,20.0,49.17,40.7,0.18,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,107,Bolzano,BZ,0,23.0,,23.0,57.31,40.1,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,198,Ospedale Erba Renaldi Menaggio PS Generale,CO,0,0.0,2.0,2.0,5.0,40.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,319,Santissima Trinita',FR,0,1.0,9.0,10.0,25.0,40.0,0.11,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,72,Pronto Soccorso Ospedale Maggiore Ostetrico Bologna,BO,0,0.0,3.0,3.0,7.5,40.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,169,Istituto Clinico S.Rocco Ome PS Generale,BS,0,1.0,4.0,5.0,12.5,40.0,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,177,Ospedale C. Ondoli  Angera PS Generale,VA,0,0.0,6.0,6.0,15.0,40.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,57,Pronto Soccorso Generale Arco,TN,0,0.0,7.0,7.0,17.6,39.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,29,Pronto Soccorso San Donà di Piave,VE,0,6.0,8.0,14.0,35.3,39.7,0.75,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,331,DEI BIANCHI CORLEONE,PA,0,0.0,5.0,5.0,12.66,39.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,155,IRCCS Galeazzi – Sant’Ambrogio PS Generale,MI,0,4.0,10.0,14.0,35.5,39.4,0.4,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,270,Presidio Ospedaliero di Desio PS Generale,MB,0,5.0,18.0,23.0,59.16,38.9,0.28,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,10,Pronto Soccorso Pediatrico Azienda Ospedaliera di Padova,PD,0,0.0,9.0,9.0,23.34,38.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,316,Sant'Eugenio,RM,0,1.0,16.0,17.0,44.1,38.5,0.06,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,130,Nuovo Ospedale Borgo S. Lorenzo,FI,0,1.0,10.0,11.0,28.89,38.1,0.1,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,8,Pronto Soccorso Cittadella,PD,0,1.0,15.0,16.0,42.17,37.9,0.07,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,251,Policlinico S. Matteo Pavia PS Generale,PV,0,7.0,28.0,35.0,92.5,37.8,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,175,Ospedale Bassini Cinisello PS Generale,MI,0,4.0,8.0,12.0,31.83,37.7,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,287,G. Battista Grassi,RM,0,2.0,16.0,18.0,48.0,37.5,0.12,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,94,San Paolo,SV,0,4.0,13.0,17.0,45.33,37.5,0.31,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,22,Pronto Soccorso Vittorio Veneto,TV,0,1.0,6.0,7.0,18.67,37.5,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,2,Pronto Soccorso Belluno,BL,0,1.0,11.0,12.0,32.16,37.3,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,200,Ospedale Fatebenefratelli PS Oftalmico,MI,0,10.0,1.0,11.0,29.66,37.1,10.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,218,Ospedale Pieve Di Coriano PS Generale,MN,0,2.0,6.0,8.0,21.83,36.6,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,172,Osp SS Capitanio Gerosa Lovere PS Generale,BG,0,1.0,4.0,5.0,13.69,36.5,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,206,Ospedale M.O. Locatelli Piario PS Generale,BG,0,1.0,5.0,6.0,16.5,36.4,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,39,Pronto Soccorso Santorso Pediatrico,VI,0,1.0,1.0,2.0,5.5,36.4,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,281,Citta' di Aprilia,LT,0,2.0,9.0,11.0,30.23,36.4,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,59,Pronto Soccorso Generale Cles,TN,0,4.0,4.0,8.0,22.14,36.1,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,266,Presidio Ospedaliero Oglio Po PS Generale,CR,0,2.0,7.0,9.0,25.05,35.9,0.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,313,Sandro Pertini,RM,0,3.0,13.0,16.0,45.33,35.3,0.23,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,44,Pronto Soccorso Bussolengo,VR,0,2.0,3.0,5.0,14.3,35.0,0.67,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,286,FBF-Gemelli Isola Tiberina,RM,0,6.0,2.0,8.0,23.0,34.8,3.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,117,Pronto Soccorso Latisana,,0,5.0,3.0,8.0,23.0,34.8,1.67,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,42,Pronto soccorso Valdagno,VI,0,1.0,4.0,5.0,14.66,34.1,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,192,Ospedale Del Ponte PS Pediatrico,VA,0,1.0,4.0,5.0,14.66,34.1,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,110,Merano,BZ,0,11.0,,11.0,32.67,33.7,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-ferrara,104,Ospedale Cento,FE,0,0.0,8.0,8.0,24.0,33.3,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,30,Pronto Soccorso Sottomarina-Chioggia,VE,0,1.0,11.0,12.0,36.0,33.3,0.09,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,240,Ospedale Valcamonica Edolo PS Generale,BS,0,0.0,2.0,2.0,6.0,33.3,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,327,CERVELLO,PA,0,5.0,0.0,5.0,15.02,33.3,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,3,Pronto Soccorso Feltre,BL,0,3.0,7.0,10.0,30.17,33.1,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,102,Santa Corona,SV,0,2.0,12.0,14.0,42.83,32.7,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,73,Pronto Soccorso Ospedale Maggiore Pediatrico Bologna,BO,0,0.0,4.0,4.0,12.34,32.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,1,Pronto Soccorso Agordo,BL,0,1.0,2.0,3.0,9.33,32.2,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,27,Pronto Soccorso Ospedaliero e CO - PO Venezia,VE,0,2.0,9.0,11.0,34.13,32.2,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,66,Pronto soccorso generale Rovereto,TN,0,4.0,8.0,12.0,37.67,31.9,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,193,Ospedale Desenzano PS Generale,BS,0,7.0,6.0,13.0,41.19,31.6,1.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,253,Policlinico S. Matteo Pavia PS Ostetrico,PV,0,0.0,2.0,2.0,6.5,30.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,314,Sant'Andrea,RM,0,2.0,10.0,12.0,39.5,30.4,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,6,Pronto Soccorso Azienda Ospedaliera di Padova,PD,0,7.0,20.0,27.0,91.33,29.6,0.35,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,318,Santa Scolastica,FR,0,3.0,7.0,10.0,34.18,29.3,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,301,Policlinico Casilino,RM,0,14.0,6.0,20.0,68.21,29.3,2.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,18,Pronto Soccorso Conegliano,TV,0,1.0,13.0,14.0,47.81,29.3,0.08,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,piemonte-vercelli,346,Borgosesia,VC,0,0.0,6.0,6.0,20.52,29.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,60,Pronto soccorso Chirurgico-Traumatologico Trento — Chirurgico-Traumatologico,TN,0,4.0,1.0,5.0,17.31,28.9,4.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,43,Punto Primo Intervento Lonigo,VI,0,0.0,1.0,1.0,3.5,28.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,209,Ospedale Maggiore Lodi PS Generale,LO,0,4.0,13.0,17.0,59.66,28.5,0.31,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,335,PAOLO BORSELLINO MARSALA,TP,0,2.0,6.0,8.0,28.17,28.4,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,181,Ospedale Ca' Granda Niguarda  PS Ostetrico,MI,0,0.0,2.0,2.0,7.04,28.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,215,Ospedale P. Fenaroli Alzano L. PS Generale,BG,0,3.0,3.0,6.0,21.17,28.3,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,56,Pronto Soccorso Cavalese,TN,0,1.0,2.0,3.0,10.67,28.1,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,280,Campus Biomedico,RM,0,0.0,12.0,12.0,42.66,28.1,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-romagna,83,Pronto Soccorso Cesena - Ospedale Bufalini,FC,0,13.0,,13.0,47.47,27.4,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,312,San Sebastiano Martire,RM,0,2.0,4.0,6.0,22.0,27.3,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,256,Pres Ospedaliero Montichiari PS Generale,BS,0,1.0,3.0,4.0,14.67,27.3,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,259,Presidio Ospedaliero Buzzi PS Ostetrico,MI,0,1.0,1.0,2.0,7.36,27.2,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,260,Presidio Ospedaliero Buzzi PS Pediatrico,MI,0,4.0,2.0,6.0,22.03,27.2,2.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,159,IRCCS S. Raffaele PS Ostetrico,MI,0,0.0,1.0,1.0,3.67,27.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,liguria,91,Gaslini - Pediatrico,GE,0,3.0,4.0,7.0,25.83,27.1,0.75,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,62,Pronto soccorso Ginecologico Trento — Ginecologico,TN,0,1.0,1.0,2.0,7.47,26.8,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,323,A.R.N.A.S. CIVICO PEDIATRICO,PA,0,2.0,6.0,8.0,29.84,26.8,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,211,Ospedale Montecchi PS Generale,MN,0,0.0,4.0,4.0,15.0,26.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,162,Ist. Clinico  S. Anna Brescia PS Generale,BS,0,3.0,3.0,6.0,22.51,26.7,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,325,B. NAGAR PANTELLERIA,TP,1,0.0,2.0,2.0,7.5,26.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,227,Ospedale S. Giuseppe  PS Generale,MI,0,0.0,8.0,8.0,30.33,26.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,150,Casa Cura Mater D. Castellanza PS Generale,VA,0,4.0,5.0,9.0,34.52,26.1,0.8,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,284,Dono Svizzero,LT,0,2.0,7.0,9.0,35.5,25.4,0.29,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,41,Pronto soccorso Arzignano,VI,0,1.0,6.0,7.0,27.63,25.3,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,228,Ospedale S. Maria d.S. Melzo PS Generale,MI,0,2.0,5.0,7.0,27.7,25.3,0.4,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,304,San Camillo-Forlanini,RM,0,2.0,12.0,14.0,55.23,25.3,0.17,0
+2026-12-23T20:40:00Z,2026-12-23 21:40,calabria-cosenza,146,San Giovanni in Fiore,CS,1,0.0,2.0,2.0,8.0,25.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,toscana-centro,129,L. Pacini S. Marcello P.se,PT,0,0.0,1.0,1.0,4.0,25.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,302,San Benedetto,FR,0,0.0,4.0,4.0,16.06,24.9,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,149,CTO Traumatologico Ortopedico  PS Ortopedico/Traumatologico,MI,0,4.0,1.0,5.0,20.16,24.8,4.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,113,Vipiteno,BZ,1,2.0,,2.0,8.17,24.5,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,332,FONDAZIONE GIGLIO CEFALÙ,PA,0,1.0,6.0,7.0,30.0,23.3,0.17,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,276,Bambino Gesu',RM,0,3.0,7.0,10.0,43.0,23.3,0.43,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,340,VILLA SOFIA,PA,0,4.0,0.0,4.0,17.35,23.1,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,263,Presidio Ospedaliero Civili BS PS Ostetrico - Ginecologico,BS,0,0.0,2.0,2.0,8.66,23.1,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,81,Pronto Soccorso Ostetrico Ginecologico Policlinico Malpighi Bologna,BO,0,2.0,0.0,2.0,8.67,23.1,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,campania-fbf,342,OSPEDALE S.CUORE DI GESU',BN,0,1.0,3.0,4.0,17.5,22.9,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,243,Ospedale Vizzolo Predabissi PS Generale,MI,0,2.0,9.0,11.0,48.36,22.7,0.22,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,20,Pronto Soccorso Oderzo,TV,0,0.0,5.0,5.0,22.63,22.1,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,273,A. Fiorini,LT,0,0.0,6.0,6.0,27.67,21.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,78,Pronto Soccorso Ospedale di Loiano,BO,0,0.0,1.0,1.0,4.67,21.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,174,Ospedale A. Manzoni Lecco PS Ostetrico,LC,0,1.0,0.0,1.0,4.67,21.4,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-ferrara,103,Ospedale Argenta,FE,0,1.0,2.0,3.0,14.0,21.4,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,282,Coniugi Bernardini,RM,0,1.0,3.0,4.0,19.17,20.9,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,258,Presidio Ospedaliero Asola PS Generale,MN,0,2.0,0.0,2.0,9.84,20.3,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,37,Pronto Soccorso Santorso,VI,0,1.0,7.0,8.0,40.83,19.6,0.14,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,237,Ospedale Sondrio PS Generale,SO,0,1.0,5.0,6.0,31.33,19.2,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,294,Ospedale dei Castelli,RM,0,0.0,7.0,7.0,37.67,18.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,112,Silandro,BZ,0,2.0,,2.0,10.74,18.6,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,339,V. EMANUELE II CASTELVETRANO,TP,0,1.0,3.0,4.0,22.5,17.8,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,82,Pronto Soccorso Pediatrico Policlinico Malpighi Bologna,BO,0,0.0,2.0,2.0,11.33,17.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,179,Ospedale C. Poma Mantova PS Pediatrico,MN,0,1.0,1.0,2.0,11.5,17.4,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,283,Cristo Re,RM,0,1.0,3.0,4.0,23.0,17.4,0.33,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,275,Aurelia Hospital,RM,0,1.0,4.0,5.0,28.91,17.3,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,65,Pronto soccorso Tione,TN,0,0.0,2.0,2.0,12.33,16.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,166,Istituto Auxologico San Luca PS Cardiologico,MI,0,0.0,2.0,2.0,12.33,16.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,9,Pronto Soccorso Ospedale Sant'Antonio,PD,0,1.0,5.0,6.0,38.76,15.5,0.2,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,68,Pronto Soccorso Istituto Ortopedico Rizzoli,BO,0,2.0,5.0,7.0,45.47,15.4,0.4,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,277,Bambino Gesu' Palidoro,RM,0,1.0,2.0,3.0,19.66,15.3,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,139,Cariati,CS,0,2.0,0.0,2.0,13.1,15.3,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,167,Istituto Clinico Beato Matteo PS Generale,PV,0,0.0,2.0,2.0,13.16,15.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,140,Castrovillari,CS,0,1.0,4.0,5.0,33.02,15.1,0.25,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,52,Pronto Soccorso Pediatrico AOUI Verona Osp. B.Trento,VR,0,0.0,2.0,2.0,13.67,14.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,289,L. Parodi Delfino,RM,0,1.0,2.0,3.0,20.86,14.4,0.5,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,143,Paola,CS,1,0.0,3.0,3.0,22.0,13.6,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,248,Policlinico Milano PS Pediatrico - De Marchi,MI,0,1.0,1.0,2.0,15.2,13.2,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,191,Ospedale Del Ponte PPI Ostetrico Ginecologico,VA,0,0.0,1.0,1.0,7.83,12.8,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,161,IRCCS San Gerardo PS Ostetrico,MB,0,0.0,1.0,1.0,7.86,12.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,51,Pronto Soccorso Ostetrico-Ginecologico AOUI Verona Osp. B.Trento,VR,0,1.0,0.0,1.0,8.0,12.5,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,207,Ospedale Macedonio Melloni PS Ostetrico Ginecologico Pediatrico,MI,0,1.0,0.0,1.0,8.16,12.3,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,190,Ospedale Dei Bambini BS PS Pediatrico,BS,0,0.0,3.0,3.0,25.19,11.9,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,friuli-venezia-giulia,118,Pronto Soccorso Maggiore,,0,2.0,0.0,2.0,17.5,11.4,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,234,Ospedale SS Trinità Romano L. PS Generale,BG,0,1.0,1.0,2.0,18.5,10.8,1.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,291,Oftalmico,RM,0,4.0,0.0,4.0,37.5,10.7,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,147,Trebisacce,CS,1,0.0,1.0,1.0,10.0,10.0,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,bolzano,109,Brunico,BZ,1,2.0,,2.0,20.17,9.9,,1
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,265,Presidio Ospedaliero Gardone  PS Generale,BS,0,0.0,2.0,2.0,20.17,9.9,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,trento,64,Pronto soccorso Pediatrico Trento — Pediatrico,TN,0,1.0,0.0,1.0,10.17,9.8,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,138,Acri,CS,1,0.0,1.0,1.0,10.58,9.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,69,Pronto Soccorso Oculistico Policlinico Malpighi Bologna,BO,0,1.0,0.0,1.0,10.67,9.4,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,309,San Giovanni di Dio,LT,0,1.0,0.0,1.0,11.05,9.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,16,Pronto Soccorso P.O. di Trecenta,RO,0,1.0,0.0,1.0,11.83,8.5,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,214,Ospedale Moriggia P. Gravedona PS Generale,CO,0,1.0,0.0,1.0,12.5,8.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,274,Andosilla,VT,0,0.0,1.0,1.0,13.33,7.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,226,Ospedale S. Giovanni Bianco PS Generale,BG,0,0.0,1.0,1.0,13.33,7.5,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,151,Centro Cardiologico Monzino PS Cardiologico,MI,0,1.0,0.0,1.0,15.66,6.4,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,247,Policlinico Milano PS Ostetrico Ginecologico,MI,0,0.0,1.0,1.0,15.66,6.4,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,189,Ospedale Cuggiono PS Generale,MI,0,1.0,0.0,1.0,16.33,6.1,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,141,Cetraro,CS,1,0.0,1.0,1.0,21.18,4.7,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,296,P. Colombo,RM,0,1.0,0.0,1.0,25.06,4.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,165,Ist. Ortopedico Gaetano Pini PS Traumatologico,MI,0,0.0,1.0,1.0,31.7,3.2,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,229,Ospedale S. Maria d.S. Melzo PS Ostetrico,MI,0,0.0,0.0,0.0,2.33,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,38,Pronto Soccorso Santorso Ginecologico,VI,0,0.0,0.0,0.0,1.17,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,palermo-trapani,328,CERVELLO PEDIATRICO,PA,0,0.0,0.0,0.0,6.67,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,252,Policlinico S. Matteo Pavia PS Oculistico,PV,0,0.0,0.0,0.0,5.69,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,244,Ospedale Vizzolo Predabissi PS Ostetrico,MI,0,0.0,0.0,0.0,2.66,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,5,Punto Primo Intervento Auronzo,BL,0,0.0,0.0,0.0,1.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,271,Presidio Ospedaliero di Iseo PS Generale,BS,0,0.0,0.0,0.0,12.68,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,197,Ospedale Di Erba PS Pediatrico,CO,0,0.0,0.0,0.0,3.67,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,231,Ospedale S. Paolo PS Ginecologico,MI,0,0.0,0.0,0.0,4.17,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,272,A. Angelucci,RM,0,0.0,0.0,0.0,11.38,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,196,Ospedale Di Erba PS Ginecologico,CO,0,0.0,0.0,0.0,1.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,217,Ospedale Papa Giovanni XXIII PS Ostetrico Ginecologico,BG,0,0.0,0.0,0.0,7.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,224,Ospedale S. Anna Como PS Pediatrico,CO,0,0.0,0.0,0.0,10.67,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,232,Ospedale S. Paolo PS Odontoiatrico,MI,0,0.0,0.0,0.0,7.5,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,235,Ospedale SS. Annunziata Varzi PS Generale,PV,0,0.0,0.0,0.0,4.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,212,Ospedale Morbegno Punto di Primo Intervento,SO,0,0.0,0.0,0.0,6.04,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,145,Rossano,CS,1,0.0,0.0,0.0,25.5,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,170,Livigno Punto di Primo Intervento,SO,0,0.0,0.0,0.0,3.34,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,213,Ospedale Morelli Sondalo PS Generale,SO,0,0.0,0.0,0.0,11.5,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,288,I.C.O.T.,LT,0,0.0,0.0,0.0,11.5,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,292,Ospedale Civile,VT,0,0.0,0.0,0.0,3.25,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lazio,279,C.T.O. Andrea Alesini,RM,0,0.0,0.0,0.0,15.83,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,lombardia,182,Ospedale Chiavenna PS Generale,SO,0,0.0,0.0,0.0,6.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,33,Punto Primo Intervento Cavallino,VE,0,0.0,0.0,0.0,1.17,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,32,Punto Primo Intervento Caorle,VE,0,0.0,0.0,0.0,1.0,0.0,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,31,Punto Primo Intervento Bibione,VE,0,0.0,0.0,0.0,,,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,veneto,11,Pronto Soccorso Piove di Sacco,PD,0,0.0,0.0,0.0,,,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,campania-caserta,343,Caserta,CE,0,,53.0,,,,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,calabria-cosenza,142,Corigliano,CS,1,0.0,2.0,2.0,,,0.0,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,80,Pronto Soccorso Ospedale di Vergato,BO,0,0.0,0.0,0.0,,,,0
+2026-12-24T07:10:00Z,2026-12-24 08:10,emilia-romagna-bologna,77,Pronto Soccorso Ospedale di Budrio,BO,0,0.0,0.0,0.0,,,,0
