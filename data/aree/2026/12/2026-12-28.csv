@@ -1,0 +1,5 @@
+rilevato_il,ora_locale,scaricato_il,regione,presidi,con_attesa,attesa_totale,attesa_bassa,in_visita_totale,stale,attesa_rosso,attesa_arancione,attesa_giallo,attesa_verde,attesa_bianco
+2026-12-28T00:00:00Z,2026-12-28 01:00,2026-12-28T00:03:57Z,emilia-romagna-bologna,16,10,55,31,136,0,1,5,18,21,10
+2026-12-28T00:00:00Z,2026-12-28 01:00,2026-12-28T00:03:57Z,emilia-romagna-romagna,7,7,237,63,0,0,19,40,115,53,10
+2026-12-28T00:00:00Z,2026-12-28 01:00,2026-12-28T00:03:57Z,toscana-centro,9,7,55,20,470,0,1,0,34,19,1
+2026-12-28T00:00:00Z,2026-12-28 01:00,2026-12-28T00:03:57Z,veneto,54,27,196,169,713,0,0,12,15,46,123
